@@ -15,8 +15,8 @@ Article.destroy_all
 
 10.times do
   Article.create!(
-    title: Faker::Lorem.sentence,
-    content: Faker::Lorem.paragraph
+    title: Faker::Fantasy::Tolkien.character,
+    content: Faker::Books::Dune.saying
   )
 end
 
