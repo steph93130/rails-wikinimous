@@ -1,0 +1,44 @@
+<div class="container d-flex justify-content-center align-items-center vh-100">
+  <div class="w-50 text-center">
+
+    <h1 class="mb-4">Bibliothèque</h1>
+    <h5 class="mb-4">Vos article</h5>
+
+    <div class="visu">
+
+      <% @articles.each do |article| %>
+
+        <div class="card mb-3 mx-auto w-75">
+          <div class="card-body d-flex justify-content-between align-items-center">
+
+            <div class="d-flex align-items-center gap-3">
+
+                         <%= link_to article.title,
+                  article_path(article),
+                  class: "text-decoration-none fw-bold text-primary" %>
+
+            </div>
+
+            <%= button_to "Delete",
+                article_path(article),
+                method: :delete,
+                data: {
+                  turbo_confirm: "Are you sure?"
+                },
+                class: "btn btn-danger btn-sm" %>
+
+          </div>
+        </div>
+
+      <% end %>
+
+    </div>
+
+    <div class="mb-4">
+      <%= link_to "Nouvel article",
+          new_article_path,
+          class: "btn btn-primary" %>
+    </div>
+
+  </div>
+</div>

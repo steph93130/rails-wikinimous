@@ -8,3 +8,9 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+ body {
+background-color: #202020;
+color: white;
+
+ }

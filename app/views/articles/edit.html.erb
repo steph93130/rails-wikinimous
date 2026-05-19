@@ -1,0 +1,30 @@
+<div class="container d-flex justify-content-center align-items-center vh-100">
+  <div class="w-50 text-center">
+
+    <h1 class="mb-4">MODIFIER</h1>
+    <h5>Modifier votre article</h5>
+
+    <div class="visu mb-4">
+
+      <%= form_with model: @article do |f| %>
+
+        <div class="mb-4 text-start">
+          <%= f.label :title, class: "d-block mb-2" %>
+          <%= f.text_field :title, class: "form-control" %>
+        </div>
+
+        <div class="mb-4 text-start">
+          <%= f.label :content, class: "d-block mb-2" %>
+          <%= f.text_area :content, class: "form-control" %>
+        </div>
+
+
+        <div class="mb-4">
+          <%= f.submit "Modifier", class: "btn btn-primary" %>
+        </div>
+
+      <% end %>
+
+    </div>
+  </div>
+</div>
